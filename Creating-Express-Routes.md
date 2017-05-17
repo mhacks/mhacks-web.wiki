@@ -50,3 +50,18 @@ Finally, we must export our router like we do everything else
 ````javascript
 module.exports = router;
 ````
+
+## Exposing the Route
+In `api.js`, we declare our handlers for groups of routes. Following our authentication example, we are putting all those routes into the authHandler.
+
+````javascript
+var authHandler = require('./api/auth.js'); // auth.js is where /login is declared
+````
+
+We can now tell our router to namespace these routes in a way.
+
+````javascript
+router.user('/auth', authHandler);
+````
+
+Now, all requests with `/auth` as a prefix will be directed to the authHandler.
