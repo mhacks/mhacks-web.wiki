@@ -4,13 +4,14 @@
 3. Checkout your branch: `git checkout my-feature`  
     ----- _to branch and checkout in one command:_ `git checkout -b my-feature`
 4. Implement your feature with as many commits as you'd like
-5. Push your branch to GitHub: `git push origin my-feature`
-6. On GitHub click "Open Pull Request"
-7. Fill in the information for your pull request following the template
-8. Tag 1-2 people that you think might want to review it
-9. Get feedback, talk about the feedback, implement any agreed changes, commit them and push, repeat until you have all thumbs up (👍)
-10. Squash and merge on GitHub
-11. Profit?
+5. Run `yarn run test` to test your code against our CI. This will ensure that your code is formatted well (it will ask you if you want to autoformat certain files) and complies with eslint.
+6. Push your branch to GitHub: `git push origin my-feature`
+7. On GitHub click "Open Pull Request"
+8. Fill in the information for your pull request following the template
+9. Tag 1-2 people that you think might want to review it
+10. Get feedback, talk about the feedback, implement any agreed changes, commit them and push, repeat until you have all thumbs up (👍)
+11. Squash and merge on GitHub
+12. Profit?
 
 ## MHacks Git Flow
 
