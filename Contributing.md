@@ -28,3 +28,7 @@ A pull request is a request to merge the code in your feature into the _master_ 
 ## Keeping your branch up to date
 
 While working on your feature, it is likely that some commits may have been pushed to master before you are done working. It is convenient to keep your branch in sync with master to fix merge conflicts and get general updates before you open your pull request. Personally, I recommend rebasing your feature branch on top of master rather than merge commits. See [here](https://www.atlassian.com/git/tutorials/merging-vs-rebasing) for a good explanation. To do this, run `git rebase master` while on your feature branch (make sure your master branch is up to date first).
+
+## Testing your code against the CI
+
+All code that is pushed to GitHub will run through our Travis-CI. This will ensure that our code follows our standards and continues to be as readable and clean as possible. The CI will do two things. First it will run eslint as a static code analyzer to make sure code is clean, syntax error free, and ready for production. Next, it will run prettier which is a very well opinionated code formatter. It takes the effort out of ensuring our code follows good formatting standards and is easy to use. They can both be ran with `yarn run test`, which will first check the code with eslint for any errors. If there are no errors, prettier will do it's job, reporting to you the files that will be changed by the test. You can answer yes or no to allow prettier to continue.
